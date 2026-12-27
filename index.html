@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 2</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 2 (야고보서 1~5장 · 베드로전서 1~5장 · 베드로후서 1~3장 · 요한일서 1~5장 · 요한이서 1장 · 요한삼서 1장 · 유다서 1장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 2 (야고보서 1~5장 · 베드로전서 1~5장 · 베드로후서 1~3장 · 요한일서 1~5장 · 요한이서 1장 · 요한삼서 1장 · 유다서 1장 · 요한계시록 1~22장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 2</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(공동서신 7권 21장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(공동서신 7권 21장 + 요한계시록 1~22장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>야고보서 1~5장</h2>
@@ -57,7 +57,10 @@
   <h2>유다서 1장</h2>
   <ul id="jud"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 21장</footer>
+  <h2>요한계시록 1~22장</h2>
+  <ul id="rev"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 43장</footer>
 </main>
 <script>
 (function () {
@@ -89,6 +92,13 @@
     [1, '3분 52초']
   ];
   renderList('jud', '유다서', 'jude', jud);
+  var rev = [
+    [1, '2분 58초'], [2, '4분 8초'], [3, '3분 24초'], [4, '1분 41초'], [5, '2분 11초'], [6, '2분 29초'], [7, '2분 38초'],
+    [8, '1분 44초'], [9, '3분 0초'], [10, '1분 37초'], [11, '2분 55초'], [12, '3분 19초'], [13, '2분 33초'],
+    [14, '3분 20초'], [15, '1분 24초'], [16, '2분 45초'], [17, '2분 47초'], [18, '4분 24초'], [19, '3분 15초'],
+    [20, '2분 55초'], [21, '4분 0초'], [22, '3분 2초']
+  ];
+  renderList('rev', '요한계시록', 'revelation', rev);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
