@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 2</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 2 (야고보서 1~5장 · 베드로전서 1~5장 · 베드로후서 1~3장 · 요한일서 1~5장 · 요한이서 1장 · 요한삼서 1장 · 유다서 1장 · 요한계시록 1~22장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 2 (야고보서 1~5장 · 베드로전서 1~5장 · 베드로후서 1~3장 · 요한일서 1~5장 · 요한이서 1장 · 요한삼서 1장 · 유다서 1장 · 요한계시록 1~22장 · 마태복음 1~28장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 2</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(공동서신 7권 21장 + 요한계시록 1~22장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(공동서신 7권 21장 + 요한계시록 1~22장 + 마태복음 1~28장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>야고보서 1~5장</h2>
@@ -60,7 +60,10 @@
   <h2>요한계시록 1~22장</h2>
   <ul id="rev"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 43장</footer>
+  <h2>마태복음 1~28장</h2>
+  <ul id="mat"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 71장</footer>
 </main>
 <script>
 (function () {
@@ -99,6 +102,14 @@
     [20, '2분 55초'], [21, '4분 0초'], [22, '3분 2초']
   ];
   renderList('rev', '요한계시록', 'revelation', rev);
+  var mat = [
+    [1, '3분 0초'], [2, '2분 52초'], [3, '2분 16초'], [4, '3분 3초'], [5, '5분 49초'], [6, '4분 33초'], [7, '3분 18초'],
+    [8, '4분 5초'], [9, '4분 49초'], [10, '5분 1초'], [11, '3분 53초'], [12, '5분 54초'], [13, '6분 22초'],
+    [14, '3분 32초'], [15, '4분 25초'], [16, '3분 34초'], [17, '3분 31초'], [18, '4분 9초'], [19, '3분 54초'],
+    [20, '3분 52초'], [21, '6분 20초'], [22, '4분 45초'], [23, '4분 41초'], [24, '5분 19초'], [25, '5분 23초'],
+    [26, '9분 4초'], [27, '7분 20초'], [28, '2분 15초']
+  ];
+  renderList('mat', '마태복음', 'matthew', mat);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
