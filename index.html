@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 2</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 2 (야고보서 1~5장 · 베드로전서 1~5장 · 베드로후서 1~3장 · 요한일서 1~5장 · 요한이서 1장 · 요한삼서 1장 · 유다서 1장 · 요한계시록 1~22장 · 마태복음 1~28장 · 마가복음 1~16장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 2 (야고보서 1~5장 · 베드로전서 1~5장 · 베드로후서 1~3장 · 요한일서 1~5장 · 요한이서 1장 · 요한삼서 1장 · 유다서 1장 · 요한계시록 1~22장 · 마태복음 1~28장 · 마가복음 1~16장 · 누가복음 1~24장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -33,7 +33,7 @@
 <body>
 <main>
   <h1>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 2</h1>
-  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(공동서신 7권 21장 + 요한계시록 1~22장 + 마태복음 1~28장 + 마가복음 1~16장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a>에 있습니다.</p>
+  <p class="lead">따뜻한교회 2027 성경통독 앱의 AI 성우 낭독 MP3 파일입니다(공동서신 7권 21장 + 요한계시록 1~22장 + 마태복음 1~28장 + 마가복음 1~16장 + 누가복음 1~24장). 앱에서 바로 들을 수 있고, 아래에서 각 장을 따로 재생할 수도 있습니다. 이전에 만든 오디오는 <a href="https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/">오디오 저장소 1</a>에 있습니다.</p>
   <a class="app" href="https://zusarang1925-sketch.github.io/warm-church-bible-2027/">따뜻한 말씀한끼 앱 열기</a>
 
   <h2>야고보서 1~5장</h2>
@@ -66,7 +66,10 @@
   <h2>마가복음 1~16장</h2>
   <ul id="mrk"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 87장</footer>
+  <h2>누가복음 1~24장</h2>
+  <ul id="luk"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 111장</footer>
 </main>
 <script>
 (function () {
@@ -119,6 +122,13 @@
     [14, '8분 38초'], [15, '4분 53초'], [16, '2분 37초']
   ];
   renderList('mrk', '마가복음', 'mark', mrk);
+  var luk = [
+    [1, '8분 3초'], [2, '5분 28초'], [3, '4분 43초'], [4, '5분 30초'], [5, '4분 58초'], [6, '6분 35초'], [7, '6분 39초'],
+    [8, '7분 11초'], [9, '7분 31초'], [10, '5분 32초'], [11, '6분 52초'], [12, '7분 26초'], [13, '4분 42초'],
+    [14, '4분 4초'], [15, '3분 43초'], [16, '4분 19초'], [17, '3분 55초'], [18, '5분 12초'], [19, '5분 4초'],
+    [20, '5분 10초'], [21, '4분 14초'], [22, '7분 40초'], [23, '6분 16초'], [24, '5분 32초']
+  ];
+  renderList('luk', '누가복음', 'luke', luk);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
